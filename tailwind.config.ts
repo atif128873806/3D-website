@@ -9,8 +9,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        bg: "#050505",
+        "accent-blue": "#0050FF",
+        "accent-cyan": "#00D6FF",
+      },
+      fontFamily: {
+        inter: ["Inter", "system-ui", "sans-serif"],
+      },
+      letterSpacing: {
+        tightest: "-0.04em",
       },
     },
   },
